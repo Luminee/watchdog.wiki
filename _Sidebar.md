@@ -4,4 +4,4 @@
 
 [Configuration](https://github.com/Luminee/watchdog/wiki/Configuration)
 
-[Usage](https://github.com/Luminee/watchdog/wiki/Usage)
+[Middleware](https://github.com/Luminee/watchdog/wiki/Middleware)
