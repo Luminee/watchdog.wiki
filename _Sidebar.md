@@ -5,3 +5,5 @@
 [Configuration](https://github.com/Luminee/watchdog/wiki/Configuration)
 
 [Usage](https://github.com/Luminee/watchdog/wiki/Usage)
+
+[Build](https://github.com/Luminee/watchdog/wiki/Build)
