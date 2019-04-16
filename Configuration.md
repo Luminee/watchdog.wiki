@@ -3,7 +3,7 @@ If you need ignore some route, you can
 ### Publish the `watchdog.php` to config folder
 
 ```
-php artisan vendor:publish
+php artisan vendor:publish --provider="Luminee\Watchdog\WatchdogServiceProvider"
 ```
 
 ## Configuration
