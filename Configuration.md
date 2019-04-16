@@ -12,6 +12,22 @@ php artisan vendor:publish
 
 ```php
 'ignore_route' => [
-        '/api/auth/login'
-    ],
+    '/api/auth/login'
+],
+```
+
+### Set `Account` model and name field for display
+```php
+'account' => [
+
+    'model' => 'App\Models\User\Account',
+
+    'name' => 'nickname'
+
+],
+```
+
+### Set super administrator role id
+```php
+'super_admin_id' => 1,
 ```
